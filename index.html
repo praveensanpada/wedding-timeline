@@ -1,89 +1,76 @@
 <!DOCTYPE html>
 <html lang="hi">
-
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>💐 प्रवीण सनपड़ा - विवाह कार्यक्रम 💐</title>
+    <title>💐 प्रवीण सनपड़ा - विवाह कार्यक्रम • स्थान: ग्राम- भमोरी (बिलवा रोड़), जिला बड़वानी</title>
     <style>
         body {
             margin: 0;
             font-family: 'Poppins', sans-serif;
-            background: #f8f3e9;
-            color: #4a2e17;
+            background: linear-gradient(135deg, #f3e7dd, #fbeee3);
+            color: #5a3820;
         }
 
-        /* HERO SECTION */
-        .hero {
-            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), #d7b48b;
-            height: 55vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: white;
-        }
-
-        .hero h1 {
-            font-size: 3rem;
-            margin: 0;
-            letter-spacing: 3px;
-            font-weight: 600;
-        }
-
-        /* MAIN CARD */
-        .section-title {
-            text-align: center;
-            font-size: 1.8rem;
-            margin-top: 40px;
-            color: #b07b2a;
-            font-weight: 600;
-        }
-
+        /* CARD ELEVATION + SOFT UI */
         .card {
-            background: white;
-            padding: 25px;
-            margin: 25px auto;
+            background: #ffffffcc;
+            backdrop-filter: blur(6px);
+            padding: 26px;
+            margin: 26px auto;
             width: 90%;
             max-width: 850px;
             border-radius: 22px;
-            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px) scale(1.01);
+        }
+
+        /* SECTION HEADERS */
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-top: 40px;
+            color: #b97a2f;
+            font-weight: 700;
+            text-shadow: 0px 2px 4px rgba(0,0,0,0.2);
         }
 
         h2 {
-            border-left: 6px solid #c59d5f;
-            padding-left: 12px;
-            color: #a06d1c;
-            font-size: 1.4rem;
+            border-left: 6px solid #d49b3d;
+            padding-left: 14px;
+            color: #8a5a1f;
+            font-size: 1.45rem;
         }
 
-        ul {
-            list-style: none;
-            padding: 0;
-        }
+        ul { list-style: none; padding: 0; }
 
         li {
-            background: #fff7ea;
-            padding: 14px 18px;
-            margin: 10px 0;
-            border-radius: 12px;
-            border-left: 5px solid #d5a55d;
-            font-size: 1.1rem;
+            background: #fff6e8;
+            padding: 16px 20px;
+            margin: 12px 0;
+            border-radius: 14px;
+            border-left: 5px solid #d59b4c;
+            font-size: 1.12rem;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
         }
-
-        /* FOOTER */
-        .footer {
-            margin: 40px 0;
-            text-align: center;
-            font-size: 1.1rem;
-            color: #7a5424;
-            padding-bottom: 20px;
+    @media (max-width: 480px) {
+            .section-title { font-size: 1.55rem; }
+            h2 { font-size: 1.25rem; }
+            li { font-size: 1rem; padding: 14px; }
+            .card { padding: 20px; }
         }
     </style>
 </head>
-
 <body>
-    <div class="section-title">💐 प्रवीण सनपड़ा - विवाह कार्यक्रम 💐</div>
+    <div class="section-title">💐 प्रवीण सनपड़ा - विवाह कार्यक्रम 💐<br>
+        <span style="font-size:1.2rem; color:#8a5a1f; display:flex; justify-content:center; align-items:center; gap:8px; margin-top:10px;">
+            📍 स्थान: ग्राम- भमोरी (बिलवा रोड़), जिला बड़वानी
+        </span>
+    </div>
 
     <div class="card">
         <h2>📅 11 दिसम्बर 2025 • गुरुवार</h2>
@@ -112,8 +99,5 @@
             <li>आशीर्वाद समारोह एवं नृत्य → सायं 5:00 बजे से 12:00 बजे तक</li>
         </ul>
     </div>
-    <br />
-
 </body>
-
 </html>
